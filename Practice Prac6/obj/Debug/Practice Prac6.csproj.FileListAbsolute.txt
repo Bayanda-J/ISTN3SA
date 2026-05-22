@@ -1,0 +1,11 @@
+H:\Practice Prac6\Practice Prac6\bin\Debug\Practice Prac6.exe.config
+H:\Practice Prac6\Practice Prac6\bin\Debug\Practice Prac6.exe
+H:\Practice Prac6\Practice Prac6\bin\Debug\Practice Prac6.pdb
+H:\Practice Prac6\Practice Prac6\obj\Debug\Practice Prac6.csproj.AssemblyReference.cache
+H:\Practice Prac6\Practice Prac6\obj\Debug\Practice_Prac6.Properties.Resources.resources
+H:\Practice Prac6\Practice Prac6\obj\Debug\Practice Prac6.csproj.GenerateResource.cache
+H:\Practice Prac6\Practice Prac6\obj\Debug\Practice Prac6.csproj.CoreCompileInputs.cache
+H:\Practice Prac6\Practice Prac6\obj\Debug\Practice Prac6.exe
+H:\Practice Prac6\Practice Prac6\obj\Debug\Practice Prac6.pdb
+H:\Practice Prac6\Practice Prac6\obj\Debug\Practice_Prac6.Form1.resources
+H:\Practice Prac6\Practice Prac6\obj\Debug\Practice Prac6.exe.config
